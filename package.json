@@ -2,22 +2,28 @@
   "name": "@ezugc/mcp",
   "version": "0.6.0",
   "type": "module",
-  "description": "EzUGC Model Context Protocol server \u2014 generate brand videos with any model from Claude Code or any MCP client.",
+  "description": "EzUGC Model Context Protocol server - generate AI UGC video ads, multi-model videos, and static image ads from Claude, ChatGPT, Cursor, or any MCP client.",
   "license": "MIT",
   "author": "EzUGC",
-  "homepage": "https://www.ezugc.ai",
+  "homepage": "https://www.ezugc.ai/mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/team-listnr/ezugc-mcp.git"
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "ezugc",
-    "video",
-    "ai",
-    "sora",
-    "ugc"
+    "ai-video",
+    "ugc-ads",
+    "video-generation",
+    "veo",
+    "kling",
+    "seedance",
+    "claude",
+    "chatgpt",
+    "cursor"
   ],
   "bin": {
     "ezugc-mcp": "src/index.js"
