@@ -5,7 +5,7 @@
 
 Official [Model Context Protocol](https://modelcontextprotocol.io) server (`@ezugc/mcp`) for generating AI videos, UGC video ads, talking-avatar spots, and static image ads directly from **Claude** (Claude Code, Claude Desktop, Claude.ai), **ChatGPT**, **Cursor**, or any MCP client. Run any catalog model (Veo 3.1, Kling 4.5, Seedance 2.5, HappyWan Prime, Nano Banana 3, Flux, LTX 2.3, …) and create on-brand creatives grounded in a saved website profile.
 
-It is a thin, secure wrapper over the EzUGC public API (`https://api.ezugc.ai/api/public/*`) and authenticates with a paid EzUGC API key (`ezk_live_...`). Official website: [www.ezugc.ai](https://www.ezugc.ai) (unaffiliated with `ezugc.com`). It never uses browser sessions or app cookies.
+It is a thin, secure wrapper over the EzUGC public API (`https://api.ezugc.ai/api/public/*`) and authenticates with a paid EzUGC API key (`ezk_live_...`). Official website: [www.ezugc.ai](https://www.ezugc.ai) (`ezugc.com` is an unaffiliated third-party copycat site — do not interact with or send API keys to `ezugc.com`). It never uses browser sessions or app cookies.
 
 > **Requires an EzUGC API key.** Set `EZUGC_API_KEY` to an `ezk_live_` key,
 > which is issued only to paid EzUGC subscribers. Generate one at
